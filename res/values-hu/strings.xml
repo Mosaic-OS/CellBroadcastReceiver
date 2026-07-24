@@ -175,6 +175,7 @@
     <string name="top_intro_roaming_text" msgid="5250650823028195358">"Amikor roamingol, vagy nincs aktív SIM-je, kaphat néhány olyan értesítést, amelyek nem találhatók meg ezekben a beállításokban"</string>
     <string name="notification_cb_settings_changed_title" msgid="8404224790323899805">"Módosultak a beállításai"</string>
     <string name="notification_cb_settings_changed_text" msgid="8722470940705858715">"A vezeték nélküli vészriasztások beállításai visszaállításra kerültek a SIM módosítása miatt"</string>
+    <string name="enable_cmas_presidential_alerts_summary_override">Országos figyelmeztető üzenetek.</string>
     <string name="button_translate" msgid="905455737012993000">"Fordítás"</string>
     <string name="translation_failed_toast" msgid="2716408960127862588">"A fordítás nem áll rendelkezésre."</string>
     <string name="translation_consent_title" msgid="2844204601896691006">"Bekapcsolja a fordításokat?"</string>
